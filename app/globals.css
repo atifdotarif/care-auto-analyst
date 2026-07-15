@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface-1: #12181f; /* card surface */
+  --surface-0: #0b0f14; /* page plane */
+  --text-primary: #f4f7fb;
+  --text-secondary: #a5b1c6;
+  --muted: #7c8aa5;
+  --grid: #202a38;
+  --series-1: #3987e5; /* blue  */
+  --series-2: #199e70; /* aqua  */
+  --series-3: #c98500; /* yellow */
+  --series-4: #9085e9; /* violet */
+  --good: #0ca30c;
+  --critical: #d03b3b;
+}
+
+html,
+body {
+  background: var(--surface-0);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  background: var(--surface-1);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #3ddc97 0%, #12b76a 60%, #3987e5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-glow {
+  background: radial-gradient(
+    60% 120% at 50% 0%,
+    rgba(18, 183, 106, 0.16) 0%,
+    rgba(18, 183, 106, 0) 60%
+  );
+}
+
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.04) 25%,
+    rgba(255, 255, 255, 0.09) 37%,
+    rgba(255, 255, 255, 0.04) 63%
+  );
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
